@@ -355,7 +355,7 @@ player_code,player_id,first_name,second_name,web_name,team_code,position
 616288,621,Ryan,McAidoo,McAidoo,43,Midfielder
 554054,622,Kaden,Braithwaite,Braithwaite,43,Defender
 624777,628,Allan,Andrade Elias,Allan,43,Midfielder
-547719,459,Lewis,Miley,L.Miley,4,Midfielder
+576622,683,Daniel,Armer,Armer,1,Defender
 439509,557,Christos,Tzolis,Tzolis,3,Midfielder
 215711,44,Leon,Bailey,Bailey,7,Midfielder
 122806,45,John,McGinn,McGinn,7,Midfielder
@@ -557,6 +557,7 @@ player_code,player_id,first_name,second_name,web_name,team_code,position
 232653,456,Jacob,Ramsey,J.Ramsey,4,Midfielder
 114243,457,Jacob,Murphy,J.Murphy,4,Midfielder
 180974,458,Joelinton Cássio,Apolinário de Lira,Joelinton,4,Midfielder
+547719,459,Lewis,Miley,L.Miley,4,Midfielder
 200089,460,Joe,Willock,Willock,4,Midfielder
 611665,461,Bazoumana,Touré,Touré,4,Midfielder
 636852,462,Sean,Steur,Steur,4,Midfielder
